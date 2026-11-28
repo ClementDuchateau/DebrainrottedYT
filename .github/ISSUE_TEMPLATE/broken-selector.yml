@@ -1,0 +1,43 @@
+name: Something reappeared or stopped working
+description: YouTube changed its layout and a feature broke
+title: "[Broken] "
+labels: ["broken-selector"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        YouTube changes its page structure often. The HTML of the element lets me fix this quickly.
+  - type: dropdown
+    id: feature
+    attributes:
+      label: Which feature is affected?
+      options:
+        - Thumbnails
+        - Titles
+        - Promos and sponsored tiles
+        - Latest YouTube posts
+        - Sidebar sections
+        - Playables
+        - Recommendation surveys
+        - Membership buttons
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: html
+    attributes:
+      label: HTML of the element
+      description: Right-click the element, choose Inspect, then in the DevTools console run copy(document.querySelector('...').outerHTML) and paste the result here.
+      render: html
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Firefox 133, Chrome 131, ...
+  - type: input
+    id: version
+    attributes:
+      label: Extension version
+      placeholder: 0.2
