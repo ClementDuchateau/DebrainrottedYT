@@ -26,7 +26,8 @@ html[data-cy-sidebar] :is(
   ytd-guide-entry-renderer:has(a[href*="UC-9-kyTW8ZkZNDHQJ6FgpwQ"]),
   ytd-guide-entry-renderer:has(a[href*="music.youtube.com"]),
   ytd-guide-entry-renderer:has(a[href*="youtubekids.com"]),
-  ytd-guide-entry-renderer:has(a[href*="/premium"])
+  ytd-guide-entry-renderer:has(a[href*="/premium"]),
+  ytd-guide-entry-renderer:has(a[href*="/labs"])
 ) { display: none !important; }
 
 /* Playables */

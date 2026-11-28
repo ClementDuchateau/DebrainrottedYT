@@ -1,5 +1,5 @@
 {
-  "manifest_version": 3,
+  "manifest_version": "1.0.0",
   "name": "DebrainrottedYT",
   "version": "0.2",
   "description": "Random freeze-frame thumbnails, cleaner titles, and less clutter on YouTube.",
