@@ -5,7 +5,7 @@
   "permissions": ["storage"],
   "action": {
     "default_title": "DebrainrottedYT",
-    "default_popup": "popup.html"
+    "default_popup": "popup/popup.html"
   },
   "content_scripts": [
     {
