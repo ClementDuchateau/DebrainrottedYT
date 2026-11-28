@@ -2,11 +2,26 @@
   "manifest_version": 3,
   "name": "DebrainrottedYT",
   "version": "0.2",
+  "description": "Random freeze-frame thumbnails, cleaner titles, and less clutter on YouTube.",
+
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+
   "permissions": ["storage"],
+
   "action": {
     "default_title": "DebrainrottedYT",
-    "default_popup": "popup/popup.html"
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png"
+    }
   },
+
   "content_scripts": [
     {
       "matches": ["https://www.youtube.com/*"],
@@ -15,6 +30,7 @@
       "run_at": "document_idle"
     }
   ],
+
   "browser_specific_settings": {
     "gecko": { "id": "no-brainrot@example.com" }
   }

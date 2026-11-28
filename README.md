@@ -6,6 +6,12 @@ A browser extension that makes YouTube calmer. It swaps clickbait thumbnails for
 ![The popup](docs/screenshots/popup.png)
 
 
+
+## Disclaimer
+
+This project is vibecoded.
+
+
 ## Features
 
 - **Random freeze-frame thumbnails.** Thumbnails are replaced with a random frame from the video itself, so there are no staged faces or red arrows. This also works in the notifications menu.
@@ -110,3 +116,4 @@ To add a new hide toggle:
 Free and open source. See [LICENSE](LICENSE) for the terms.
 
 This project is not affiliated with or endorsed by YouTube or Google.
+The extension icon is adapted from [Tabler Icons](https://tabler.io/icons) by Paweł Kuna, used under the MIT license (see [src/icons/LICENSE-tabler.txt](src/icons/LICENSE-tabler.txt)).
