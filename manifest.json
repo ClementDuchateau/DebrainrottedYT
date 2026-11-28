@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "DebrainrottedYT",
+  "version": "0.2",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "DebrainrottedYT",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["extension.js"],
+      "css": ["hide.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": { "id": "no-brainrot@example.com" }
+  }
+}

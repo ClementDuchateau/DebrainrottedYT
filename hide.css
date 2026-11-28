@@ -1,0 +1,53 @@
+/* promo banners + sponsored tiles */
+html[data-cy-promos] :is(
+  ytd-statement-banner-renderer, ytd-banner-promo-renderer,
+  ytd-mealbar-promo-renderer, ytd-primetime-promo-renderer,
+  ytd-brand-video-singleton-renderer, #masthead-ad,
+  ytd-ad-slot-renderer, ytd-in-feed-ad-layout-renderer,
+  ytd-display-ad-renderer, ytd-promoted-sparkles-web-renderer,
+  ytd-promoted-video-renderer,
+  ytd-rich-item-renderer:has(ytd-ad-slot-renderer),
+  ytd-rich-section-renderer:has(ytd-ad-slot-renderer)
+) { display: none !important; }
+
+/* "Latest YouTube posts" */
+html[data-cy-posts] :is(
+  ytd-rich-section-renderer:has(a[href*="/post/"]),
+  ytd-rich-section-renderer:has(ytd-post-renderer)
+) { display: none !important; }
+
+/* Sidebar "Explore" section (Music, Movies, Gaming, Podcasts, Memberships) */
+html[data-cy-sidebar] :is(
+  ytd-guide-section-renderer:has(a[href*="/gaming"], a[href*="/podcasts"], a[href*="/channel_memberships"]):not(:has(a[href*="/feed/history"], a[href*="/feed/playlists"], a[href*="/feed/subscriptions"])),
+  ytd-guide-entry-renderer:has(a[href*="/gaming"]),
+  ytd-guide-entry-renderer:has(a[href*="/podcasts"]),
+  ytd-guide-entry-renderer:has(a[href*="/channel_memberships"]),
+  ytd-guide-entry-renderer:has(a[href*="/feed/storefront"]),
+  ytd-guide-entry-renderer:has(a[href*="UC-9-kyTW8ZkZNDHQJ6FgpwQ"]),
+  ytd-guide-entry-renderer:has(a[href*="music.youtube.com"]),
+  ytd-guide-entry-renderer:has(a[href*="youtubekids.com"]),
+  ytd-guide-entry-renderer:has(a[href*="/premium"])
+) { display: none !important; }
+
+/* Playables */
+html[data-cy-playables] :is(
+  ytd-guide-entry-renderer:has(a[href*="/playables"]),
+  ytd-mini-guide-entry-renderer:has(a[href*="/playables"]),
+  ytd-rich-section-renderer:has(a[href*="/playables"]),
+  ytd-rich-item-renderer:has(a[href*="/playables"]),
+  ytd-item-section-renderer:has(a[href*="/playables"]),
+  grid-shelf-view-model:has(a[href*="/playables"])
+) { display: none !important; }
+
+/* "How was this recommendation?" survey */
+html[data-cy-survey] :is(
+  [class*="SlimlineSurvey"],
+  ytd-rich-item-renderer:has([class*="SlimlineSurvey"]),
+  ytd-rich-section-renderer:has([class*="SlimlineSurvey"]),
+  ytd-item-section-renderer:has([class*="SlimlineSurvey"])
+) { display: none !important; }
+
+/* Memberships: Join button */
+html[data-cy-memberships] :is(
+  #sponsor-button, ytd-sponsorships-offer-renderer
+) { display: none !important; }
